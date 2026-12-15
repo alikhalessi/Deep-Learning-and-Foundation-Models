@@ -4,10 +4,10 @@ This repository contains my coursework and experiments for deep learning and fou
 
 ## Contents
 
-- `Assignment 1- Ali Khalessi.ipynb`  
+- [`Assignment 1- Ali Khalessi.ipynb`](./Assignment%201-%20Ali%20Khalessi.ipynb)  
   Compares MLP performance on the MNIST dataset using **3, 5, and 10 hidden layers** with PyTorch.
 
-- `Assignment 2.ipynb`  
+- [`Assignment 2-Ali Khalessi.ipynb`](./Assignment%202-Ali%20Khalessi.ipynb)  
   Trains and evaluates **ResNet18** on a **dogs vs cats** image classification task using PyTorch and transfer learning.
 
 ## Assignment 1: MNIST MLP Depth Comparison
@@ -68,3 +68,7 @@ These notebooks were developed and run on **CSC.fi** computing resources, mainly
 ## Author
 
 **Ali Khalessi**
+
+## Reproducibility status
+
+This is a coursework portfolio, not a peer-reviewed benchmark. The two notebooks are present, but the exact historical software versions, dataset acquisition instructions, seeds and Puhti job configuration have not been independently verified in this documentation review. Notebook execution and reported outcomes were not rerun. See [reproducibility checklist](REPRODUCIBILITY.md).
